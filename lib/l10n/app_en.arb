@@ -1,0 +1,259 @@
+{
+  "@@locale": "en",
+  "appName": "CHEMVERSE",
+  "home": "Home",
+  "periodicTable": "Periodic table",
+  "tools": "Scientific tools",
+  "about": "About",
+  "searchElements": "Search by name, symbol, or atomic number",
+  "allElements": "118 recognized elements",
+  "molarMass": "Molar mass",
+  "balanceEquation": "Equation balancer",
+  "calculate": "Calculate",
+  "balance": "Balance equation",
+  "formulaHint": "Chemical formula (e.g. Ca(OH)2)",
+  "equationHint": "Reaction (e.g. H2 + O2 -> H2O)",
+  "selectElement": "Select an element to inspect its reference data",
+  "notAvailable": "Not available in this dataset",
+  "dataProvenance": "Scientific data provenance",
+  "laboratory": "Laboratory",
+  "creator": "Creator",
+  "projectRepository": "Project repository",
+  "unitConversion": "Unit conversion",
+  "learningStudio": "Learning studio",
+  "academy": "CHEMVERSE Academy",
+  "elementQuiz": "Element quiz",
+  "elementFlashcards": "Element flashcards",
+  "startQuiz": "Start quiz",
+  "startReview": "Start review",
+  "questionCount": "Question count",
+  "checkAnswer": "Check answer",
+  "nextQuestion": "Next question",
+  "viewResult": "View result",
+  "quizCompleted": "Quiz completed",
+  "correctAnswers": "Correct answers",
+  "atomicNumber": "Atomic number",
+  "periodicGroup": "Periodic group",
+  "period": "Period",
+  "elementBlock": "Element block",
+  "offlinePractice": "Offline practice",
+  "revealAnswer": "Tap to reveal",
+  "learningStudioSubtitle": "Active chemistry learning with offline quizzes and element flashcards.",
+  "learningHeroKicker": "LEARN WITH VERIFIED DATA",
+  "learningHeroTitle": "Test your chemistry knowledge, element by element.",
+  "learningHeroDescription": "Questions use element names, symbols, atomic numbers, groups, periods, and blocks. This module works offline.",
+  "bestScore": "Best score",
+  "completedQuizzes": "Quizzes completed",
+  "quizDescription": "Multiple-choice questions with feedback and a final score.",
+  "flashcardsDescription": "Review symbols, names, and positions from the 118-element catalogue.",
+  "questionTopicsDescription": "Five quiz topics: symbol, atomic number, group, period, and block.",
+  "datasetPracticeBasis": "Practice basis: {elementCount} element records in the local CHEMVERSE dataset. Group, period, and block prompts use the same versioned classification.",
+  "quizExit": "Exit quiz",
+  "chemicalSymbol": "Chemical symbol",
+  "correctAnswer": "Correct answer",
+  "notQuite": "Not quite",
+  "back": "Back",
+  "previous": "Previous",
+  "next": "Next",
+  "restartDeck": "Restart deck",
+  "fBlockSeries": "f-block series",
+  "elementNamePrompt": "What is the name of this element?",
+  "score": "Score",
+  "tryAgain": "Back and try again",
+  "correctAnswersSummary": "{correct} correct answers out of {total} questions",
+  "bestScoreSummary": "Recorded best score: {score}%",
+  "@datasetPracticeBasis": {
+    "placeholders": {
+      "elementCount": {
+        "type": "String"
+      }
+    }
+  },
+  "@correctAnswersSummary": {
+    "placeholders": {
+      "correct": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "@bestScoreSummary": {
+    "placeholders": {
+      "score": {
+        "type": "String"
+      }
+    }
+  },
+  "learningDatasetError": "The element dataset could not be loaded. Check the bundled data and try again.",
+  "quizGenerationFailed": "A quiz could not be generated from the available element data.",
+  "tapToRevealDetails": "Tap to reveal element details",
+  "quizPromptSymbolFromAtomicNumber": "Which element symbol has atomic number {atomicNumber}?",
+  "@quizPromptSymbolFromAtomicNumber": {
+    "placeholders": {
+      "atomicNumber": {
+        "type": "String"
+      }
+    }
+  },
+  "quizPromptAtomicNumberFromSymbol": "What is the atomic number of {symbol} ({elementName})?",
+  "@quizPromptAtomicNumberFromSymbol": {
+    "placeholders": {
+      "symbol": {
+        "type": "String"
+      },
+      "elementName": {
+        "type": "String"
+      }
+    }
+  },
+  "quizPromptGroupFromSymbol": "Which group contains {elementName} ({symbol})?",
+  "@quizPromptGroupFromSymbol": {
+    "placeholders": {
+      "elementName": {
+        "type": "String"
+      },
+      "symbol": {
+        "type": "String"
+      }
+    }
+  },
+  "quizPromptPeriodFromSymbol": "Which period contains {elementName} ({symbol})?",
+  "@quizPromptPeriodFromSymbol": {
+    "placeholders": {
+      "elementName": {
+        "type": "String"
+      },
+      "symbol": {
+        "type": "String"
+      }
+    }
+  },
+  "quizPromptBlockFromSymbol": "Which block does {elementName} ({symbol}) belong to?",
+  "@quizPromptBlockFromSymbol": {
+    "placeholders": {
+      "elementName": {
+        "type": "String"
+      },
+      "symbol": {
+        "type": "String"
+      }
+    }
+  },
+  "quizOptionBlock": "{block}-block",
+  "@quizOptionBlock": {
+    "placeholders": {
+      "block": {
+        "type": "String"
+      }
+    }
+  },
+  "quizExplanationSymbolFromAtomicNumber": "The correct symbol is {symbol}; atomic number {atomicNumber} belongs to {elementName}.",
+  "@quizExplanationSymbolFromAtomicNumber": {
+    "placeholders": {
+      "symbol": {
+        "type": "String"
+      },
+      "atomicNumber": {
+        "type": "String"
+      },
+      "elementName": {
+        "type": "String"
+      }
+    }
+  },
+  "quizExplanationAtomicNumberFromSymbol": "The atomic number of {symbol} is {atomicNumber}.",
+  "@quizExplanationAtomicNumberFromSymbol": {
+    "placeholders": {
+      "symbol": {
+        "type": "String"
+      },
+      "atomicNumber": {
+        "type": "String"
+      }
+    }
+  },
+  "quizExplanationGroupFromSymbol": "{symbol} is in group {group}.",
+  "@quizExplanationGroupFromSymbol": {
+    "placeholders": {
+      "symbol": {
+        "type": "String"
+      },
+      "group": {
+        "type": "String"
+      }
+    }
+  },
+  "quizExplanationPeriodFromSymbol": "{symbol} is in period {period}.",
+  "@quizExplanationPeriodFromSymbol": {
+    "placeholders": {
+      "symbol": {
+        "type": "String"
+      },
+      "period": {
+        "type": "String"
+      }
+    }
+  },
+  "quizExplanationBlockFromSymbol": "{symbol} belongs to the {block}-block.",
+  "@quizExplanationBlockFromSymbol": {
+    "placeholders": {
+      "symbol": {
+        "type": "String"
+      },
+      "block": {
+        "type": "String"
+      }
+    }
+  },
+  "learningCatalogueUnavailable": "The local element catalogue is empty or incomplete.",
+  "switchToEnglish": "Switch to English",
+  "switchToPersian": "Switch to Persian",
+  "switchToLightTheme": "Switch to light theme",
+  "switchToDarkTheme": "Switch to dark theme",
+  "assistantTitle": "Chemistry Assistant",
+  "assistantSubtitle": "Offline scientific tools · bilingual knowledge",
+  "assistantInputHint": "Ask a chemistry question or enter a formula…",
+  "assistantSend": "Send",
+  "assistantClearChat": "Clear conversation",
+  "assistantWelcomeTitle": "Your chemistry workspace, with a thinking partner",
+  "assistantWelcomeBody": "I calculate with CHEMVERSE engines, explain reviewed concepts, and tell you when data is missing.",
+  "assistantExampleMass": "Molar mass H2SO4",
+  "assistantExampleBalance": "Balance H2 + O2 -> H2O",
+  "assistantExamplePh": "pH strong acid C=0.01",
+  "assistantExampleGas": "Gas P=101.325 kPa V=22.4 L n=1 mol T=? K",
+  "assistantExampleElement": "Tell me about iron",
+  "assistantExampleConcept": "Explain stoichiometry",
+  "assistantOfflineBadge": "OFFLINE ENGINE",
+  "assistantDisclaimer": "Calculations use stated models and assumptions. This assistant is not a substitute for validated laboratory procedures or source review.",
+  "assistantLoadingData": "Loading the scientific catalogue…",
+  "assistantDataError": "The scientific catalogue could not be loaded.",
+  "assistantOpenTools": "Explore scientific tools",
+  "assistantSources": "References",
+  "assistantSteps": "Method and calculation",
+  "assistantNotes": "Assumptions and limitations",
+  "assistantPromptHelp": "What can you do?",
+  "assistantClearConfirm": "Clear this conversation?",
+  "assistantClearConfirmBody": "The messages in this session will be removed.",
+  "assistantCancel": "Cancel",
+  "assistantConfirm": "Clear",
+  "assistantRetry": "Retry",
+  "assistantExampleBuffer": "Buffer pH · pKa=4.76 base=0.1 acid=0.1",
+  "assistantExampleMolarity": "Molarity · n=0.5 mol V=250 mL",
+  "assistantExampleStoichiometry": "Limiting reagent · H2 + O2 -> H2O",
+  "assistantExampleConversion": "Convert 25 mL to L",
+  "assistantExampleAmount": "Moles from mass · H2O mass=36 g",
+  "assistantCopy": "Copy answer",
+  "assistantCopied": "Copied answer",
+  "assistantExamplePhoton": "Photon energy · wavelength=500 nm",
+  "assistantExamplePreparation": "Prepare solution · H2SO4 C=0.5 M V=250 mL",
+  "moreOptions": "More options",
+  "assistantExampleEmpirical": "Empirical formula · C=40% H=6.7% O=53.3%",
+  "assistantExampleComposition": "Mass percent composition · H2O",
+  "assistantCopyFailed": "Could not copy the answer",
+  "assistantExampleMolecularFormula": "Molecular formula · empirical=CH2O M=180.16 g/mol",
+  "assistantExampleGibbs": "Gibbs free energy · ΔH=-92.2 kJ/mol ΔS=-198 J/mol/K T=298.15 K",
+  "assistantExampleCalorimetry": "Calorimetry · m=100 g c=4.184 J/g/K ΔT=10 K",
+  "assistantExampleBeerLambert": "Beer–Lambert · A=0.5 ε=1000 L/mol/cm path=1 cm c=?"
+}

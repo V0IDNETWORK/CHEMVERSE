@@ -1,0 +1,259 @@
+{
+  "@@locale": "fa",
+  "appName": "کِم‌ورس",
+  "home": "خانه",
+  "periodicTable": "جدول تناوبی",
+  "tools": "ابزارهای علمی",
+  "about": "درباره",
+  "searchElements": "جست‌وجو بر اساس نام، نماد یا عدد اتمی",
+  "allElements": "۱۱۸ عنصر شناخته‌شده",
+  "molarMass": "جرم مولی",
+  "balanceEquation": "موازنهٔ معادله",
+  "calculate": "محاسبه",
+  "balance": "موازنه کن",
+  "formulaHint": "فرمول شیمیایی (مثلاً Ca(OH)2)",
+  "equationHint": "واکنش (مثلاً H2 + O2 -> H2O)",
+  "selectElement": "برای مشاهدهٔ داده‌های مرجع، یک عنصر را انتخاب کنید",
+  "notAvailable": "در این مجموعه‌داده موجود نیست",
+  "dataProvenance": "منشأ داده‌های علمی",
+  "laboratory": "آزمایشگاه",
+  "creator": "سازنده",
+  "projectRepository": "مخزن پروژه",
+  "unitConversion": "تبدیل واحد",
+  "learningStudio": "مرکز یادگیری",
+  "academy": "آکادمی CHEMVERSE",
+  "elementQuiz": "آزمون عناصر",
+  "elementFlashcards": "فلش‌کارت عناصر",
+  "startQuiz": "شروع آزمون",
+  "startReview": "شروع مرور",
+  "questionCount": "تعداد پرسش‌ها",
+  "checkAnswer": "ثبت پاسخ",
+  "nextQuestion": "سؤال بعدی",
+  "viewResult": "دیدن نتیجه",
+  "quizCompleted": "آزمون به پایان رسید",
+  "correctAnswers": "پاسخ‌های درست",
+  "atomicNumber": "عدد اتمی",
+  "periodicGroup": "گروه تناوبی",
+  "period": "دوره",
+  "elementBlock": "بلوک عنصر",
+  "offlinePractice": "تمرین آفلاین",
+  "revealAnswer": "برای نمایش پاسخ لمس کن",
+  "learningStudioSubtitle": "یادگیری فعال شیمی با آزمون‌های آفلاین و فلش‌کارت عناصر.",
+  "learningHeroKicker": "یادگیری بر پایهٔ دادهٔ معتبر",
+  "learningHeroTitle": "دانش شیمی‌ات را عنصر به عنصر محک بزن.",
+  "learningHeroDescription": "پرسش‌ها از نام، نماد، عدد اتمی، گروه، دوره و بلوک عناصر ساخته می‌شوند. این بخش بدون اینترنت کار می‌کند.",
+  "bestScore": "بهترین امتیاز",
+  "completedQuizzes": "آزمون تکمیل‌شده",
+  "quizDescription": "پرسش‌های چهارگزینه‌ای همراه با بازخورد و امتیاز نهایی.",
+  "flashcardsDescription": "مرور نماد، نام و جایگاه عناصر از مجموعهٔ ۱۱۸ تایی.",
+  "questionTopicsDescription": "پنج محور آزمون: نماد، عدد اتمی، گروه، دوره و بلوک.",
+  "datasetPracticeBasis": "مبنای تمرین: {elementCount} رکورد عنصر در دیتاست محلی CHEMVERSE. پرسش‌های گروه، دوره و بلوک از همان طبقه‌بندی نسخه‌بندی‌شده استفاده می‌کنند.",
+  "quizExit": "خروج از آزمون",
+  "chemicalSymbol": "نماد شیمیایی",
+  "correctAnswer": "پاسخ درست است",
+  "notQuite": "پاسخ درست نبود",
+  "back": "بازگشت",
+  "previous": "قبلی",
+  "next": "بعدی",
+  "restartDeck": "شروع از ابتدا",
+  "fBlockSeries": "سری بلوک f",
+  "elementNamePrompt": "نام این عنصر چیست؟",
+  "score": "امتیاز",
+  "tryAgain": "بازگشت و شروع دوباره",
+  "correctAnswersSummary": "{correct} پاسخ درست از {total} پرسش",
+  "bestScoreSummary": "بهترین امتیاز ثبت‌شده: {score}٪",
+  "@datasetPracticeBasis": {
+    "placeholders": {
+      "elementCount": {
+        "type": "String"
+      }
+    }
+  },
+  "@correctAnswersSummary": {
+    "placeholders": {
+      "correct": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "@bestScoreSummary": {
+    "placeholders": {
+      "score": {
+        "type": "String"
+      }
+    }
+  },
+  "learningDatasetError": "بارگذاری مجموعه‌دادهٔ عناصر ممکن نشد. دادهٔ همراه برنامه را بررسی کنید و دوباره تلاش کنید.",
+  "quizGenerationFailed": "از داده‌های فعلی عناصر امکان ساخت آزمون وجود ندارد.",
+  "tapToRevealDetails": "برای نمایش جزئیات عنصر لمس کنید",
+  "quizPromptSymbolFromAtomicNumber": "نماد عنصر با عدد اتمی {atomicNumber} چیست؟",
+  "@quizPromptSymbolFromAtomicNumber": {
+    "placeholders": {
+      "atomicNumber": {
+        "type": "String"
+      }
+    }
+  },
+  "quizPromptAtomicNumberFromSymbol": "عدد اتمی {symbol} ({elementName}) چند است؟",
+  "@quizPromptAtomicNumberFromSymbol": {
+    "placeholders": {
+      "symbol": {
+        "type": "String"
+      },
+      "elementName": {
+        "type": "String"
+      }
+    }
+  },
+  "quizPromptGroupFromSymbol": "{elementName} ({symbol}) در کدام گروه قرار دارد؟",
+  "@quizPromptGroupFromSymbol": {
+    "placeholders": {
+      "elementName": {
+        "type": "String"
+      },
+      "symbol": {
+        "type": "String"
+      }
+    }
+  },
+  "quizPromptPeriodFromSymbol": "{elementName} ({symbol}) در کدام دوره است؟",
+  "@quizPromptPeriodFromSymbol": {
+    "placeholders": {
+      "elementName": {
+        "type": "String"
+      },
+      "symbol": {
+        "type": "String"
+      }
+    }
+  },
+  "quizPromptBlockFromSymbol": "عنصر {elementName} ({symbol}) متعلق به کدام بلوک است؟",
+  "@quizPromptBlockFromSymbol": {
+    "placeholders": {
+      "elementName": {
+        "type": "String"
+      },
+      "symbol": {
+        "type": "String"
+      }
+    }
+  },
+  "quizOptionBlock": "بلوک {block}",
+  "@quizOptionBlock": {
+    "placeholders": {
+      "block": {
+        "type": "String"
+      }
+    }
+  },
+  "quizExplanationSymbolFromAtomicNumber": "پاسخ درست {symbol} است؛ عدد اتمی {atomicNumber} به {elementName} تعلق دارد.",
+  "@quizExplanationSymbolFromAtomicNumber": {
+    "placeholders": {
+      "symbol": {
+        "type": "String"
+      },
+      "atomicNumber": {
+        "type": "String"
+      },
+      "elementName": {
+        "type": "String"
+      }
+    }
+  },
+  "quizExplanationAtomicNumberFromSymbol": "عدد اتمی {symbol} برابر {atomicNumber} است.",
+  "@quizExplanationAtomicNumberFromSymbol": {
+    "placeholders": {
+      "symbol": {
+        "type": "String"
+      },
+      "atomicNumber": {
+        "type": "String"
+      }
+    }
+  },
+  "quizExplanationGroupFromSymbol": "{symbol} در گروه {group} قرار دارد.",
+  "@quizExplanationGroupFromSymbol": {
+    "placeholders": {
+      "symbol": {
+        "type": "String"
+      },
+      "group": {
+        "type": "String"
+      }
+    }
+  },
+  "quizExplanationPeriodFromSymbol": "{symbol} در دورهٔ {period} قرار دارد.",
+  "@quizExplanationPeriodFromSymbol": {
+    "placeholders": {
+      "symbol": {
+        "type": "String"
+      },
+      "period": {
+        "type": "String"
+      }
+    }
+  },
+  "quizExplanationBlockFromSymbol": "عنصر {symbol} در بلوک {block} قرار دارد.",
+  "@quizExplanationBlockFromSymbol": {
+    "placeholders": {
+      "symbol": {
+        "type": "String"
+      },
+      "block": {
+        "type": "String"
+      }
+    }
+  },
+  "learningCatalogueUnavailable": "فهرست محلی عناصر خالی یا ناقص است.",
+  "switchToEnglish": "تغییر زبان به انگلیسی",
+  "switchToPersian": "تغییر زبان به فارسی",
+  "switchToLightTheme": "تغییر پوسته به حالت روشن",
+  "switchToDarkTheme": "تغییر پوسته به حالت تاریک",
+  "assistantTitle": "دستیار شیمی",
+  "assistantSubtitle": "ابزارهای علمی آفلاین · دانش دوزبانه",
+  "assistantInputHint": "پرسش شیمی را بنویس یا فرمول وارد کن…",
+  "assistantSend": "ارسال",
+  "assistantClearChat": "پاک‌کردن گفتگو",
+  "assistantWelcomeTitle": "همراه علمی تو در میز کار شیمی",
+  "assistantWelcomeBody": "با موتورهای محاسباتی CHEMVERSE پاسخ عددی می‌دهم، مفاهیم بازبینی‌شده را توضیح می‌دهم و نبود داده را شفاف اعلام می‌کنم.",
+  "assistantExampleMass": "جرم مولی H2SO4",
+  "assistantExampleBalance": "موازنه H2 + O2 -> H2O",
+  "assistantExamplePh": "pH strong acid C=0.01",
+  "assistantExampleGas": "gas P=101.325 kPa V=22.4 L n=1 mol T=? K",
+  "assistantExampleElement": "درباره آهن",
+  "assistantExampleConcept": "استوکیومتری را توضیح بده",
+  "assistantOfflineBadge": "موتور آفلاین",
+  "assistantDisclaimer": "محاسبات بر پایهٔ مدل‌ها و فرض‌های اعلام‌شده‌اند. این دستیار جایگزین روش آزمایشگاهی اعتبارسنجی‌شده یا بررسی منبع علمی نیست.",
+  "assistantLoadingData": "در حال بارگذاری مجموعه‌دادهٔ علمی…",
+  "assistantDataError": "بارگذاری مجموعه‌دادهٔ علمی ممکن نشد.",
+  "assistantOpenTools": "کاوش ابزارهای علمی",
+  "assistantSources": "منابع",
+  "assistantSteps": "روش و محاسبه",
+  "assistantNotes": "فرض‌ها و محدودیت‌ها",
+  "assistantPromptHelp": "چه کارهایی می‌توانی انجام دهی؟",
+  "assistantClearConfirm": "گفتگوی فعلی پاک شود؟",
+  "assistantClearConfirmBody": "پیام‌های این نشست حذف می‌شوند.",
+  "assistantCancel": "لغو",
+  "assistantConfirm": "پاک شود",
+  "assistantRetry": "تلاش دوباره",
+  "assistantExampleBuffer": "pH بافر · pKa=4.76 باز=0.1 اسید=0.1",
+  "assistantExampleMolarity": "مولاریته · n=۰٫۵ mol V=۲۵۰ mL",
+  "assistantExampleStoichiometry": "واکنش‌دهندهٔ محدودکننده · H2 + O2 -> H2O",
+  "assistantExampleConversion": "تبدیل ۲۵ mL به L",
+  "assistantExampleAmount": "مول از جرم · H2O جرم=۳۶ g",
+  "assistantCopy": "کپی پاسخ",
+  "assistantCopied": "پاسخ کپی شد",
+  "assistantExamplePhoton": "انرژی فوتون · طول موج=۵۰۰ nm",
+  "assistantExamplePreparation": "تهیه محلول · H2SO4 C=۰٫۵ M V=۲۵۰ mL",
+  "moreOptions": "گزینه‌های بیشتر",
+  "assistantExampleEmpirical": "فرمول تجربی · C=۴۰٪ H=۶٫۷٪ O=۵۳٫۳٪",
+  "assistantExampleComposition": "درصد ترکیب جرمی · H2O",
+  "assistantCopyFailed": "کپی پاسخ ممکن نشد",
+  "assistantExampleMolecularFormula": "فرمول مولکولی · empirical=CH2O M=۱۸۰٫۱۶ g/mol",
+  "assistantExampleGibbs": "انرژی آزاد گیبس · ΔH=-۹۲٫۲ kJ/mol ΔS=-۱۹۸ J/mol/K T=۲۹۸٫۱۵ K",
+  "assistantExampleCalorimetry": "گرماسنجی · m=۱۰۰ g c=۴٫۱۸۴ J/g/K ΔT=۱۰ K",
+  "assistantExampleBeerLambert": "بیر–لامبرت · A=۰٫۵ epsilon=۱۰۰۰ L/mol/cm path=۱ cm c=?"
+}

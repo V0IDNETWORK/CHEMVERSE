@@ -1,0 +1,628 @@
+========== THEME ==========
+lib\app\chemverse_app.dart:10:class ChemverseApp extends StatefulWidget {
+lib\app\chemverse_app.dart:17:class _ChemverseAppState extends State<ChemverseApp> {
+lib\app\chemverse_app.dart:79:      theme: ChemverseTheme.light(),
+lib\app\chemverse_app.dart:80:      darkTheme: ChemverseTheme.dark(),
+lib\app\chemverse_app.dart:94:class _ChemverseLoadingScreen extends StatelessWidget {
+lib\app\chemverse_app.dart:109:                    colors: [ChemverseTheme.cyan, ChemverseTheme.violet],
+lib\app\chemverse_home.dart:14:class ChemverseHome extends StatefulWidget {
+lib\app\chemverse_home.dart:32:class _ChemverseHomeState extends State<ChemverseHome> {
+lib\app\chemverse_home.dart:78:                    colors: [ChemverseTheme.cyan, ChemverseTheme.violet],
+lib\app\chemverse_home.dart:99:                    color: ChemverseTheme.cyan.withValues(alpha: 0.12),
+lib\app\chemverse_home.dart:102:                  child: const Text('BETA 0.9.0', style: TextStyle(fontSize: 9, color: ChemverseTheme.cyan, letterSpacing: 1)),
+lib\app\screens\about_screen.dart:8:class AboutScreen extends StatelessWidget {
+lib\app\screens\about_screen.dart:197:class _ProjectHero extends StatelessWidget {
+lib\app\screens\about_screen.dart:213:          border: Border.all(color: ChemverseTheme.cyan.withValues(alpha: 0.24)),
+lib\app\screens\about_screen.dart:223:                  colors: [ChemverseTheme.cyan, ChemverseTheme.violet],
+lib\app\screens\about_screen.dart:265:class _CreatorCard extends StatelessWidget {
+lib\app\screens\about_screen.dart:289:                      color: ChemverseTheme.violet.withValues(alpha: 0.13),
+lib\app\screens\about_screen.dart:294:                      color: ChemverseTheme.violet,
+lib\app\screens\about_screen.dart:342:                      backgroundColor: ChemverseTheme.cyan,
+lib\app\screens\about_screen.dart:358:                  color: ChemverseTheme.cyan,
+lib\app\screens\about_screen.dart:369:class _CreditRow extends StatelessWidget {
+lib\app\screens\about_screen.dart:411:class _SourceReference {
+lib\app\screens\about_screen.dart:423:class _SourceTile extends StatelessWidget {
+lib\app\screens\about_screen.dart:439:                const Icon(Icons.menu_book_rounded, color: ChemverseTheme.cyan),
+lib\app\screens\about_screen.dart:464:                          color: ChemverseTheme.cyan,
+lib\app\screens\about_screen.dart:480:class _FeaturePill extends StatelessWidget {
+lib\app\screens\about_screen.dart:505:class _Disclaimer extends StatelessWidget {
+lib\app\screens\about_screen.dart:521:            const Icon(Icons.info_outline_rounded, color: ChemverseTheme.cyan),
+lib\app\screens\dashboard_screen.dart:11:class DashboardScreen extends ConsumerWidget {
+lib\app\screens\dashboard_screen.dart:65:                      accent: ChemverseTheme.cyan,
+lib\app\screens\dashboard_screen.dart:73:                      accent: ChemverseTheme.violet,
+lib\app\screens\dashboard_screen.dart:97:                      accent: ChemverseTheme.mint,
+lib\app\screens\dashboard_screen.dart:123:class _HeroPanel extends StatelessWidget {
+lib\app\screens\dashboard_screen.dart:140:        border: Border.all(color: ChemverseTheme.cyan.withValues(alpha: 0.23)),
+lib\app\screens\dashboard_screen.dart:160:                    const Icon(Icons.bolt_rounded, color: ChemverseTheme.cyan, size: 17),
+lib\app\screens\dashboard_screen.dart:162:                    Text(text ? 'ŸÖ€åÿ≤ ⁄©ÿßÿ± ÿ¥€åŸÖ€å' : 'THE CHEMISTRY WORKSPACE', style: const TextStyle(color: ChemverseTheme.cyan, fontSize: 11, fontWeight: FontWeight.w800, letterSpacing: 1.4)),
+lib\app\screens\dashboard_screen.dart:180:                      backgroundColor: ChemverseTheme.cyan,
+lib\app\screens\dashboard_screen.dart:199:class _AtomArtwork extends StatelessWidget {
+lib\app\screens\dashboard_screen.dart:209:          Container(width: 190, height: 190, decoration: BoxDecoration(shape: BoxShape.circle, color: ChemverseTheme.violet.withValues(alpha: 0.07))),
+lib\app\screens\dashboard_screen.dart:217:                  border: Border.all(color: index == 1 ? ChemverseTheme.violet.withValues(alpha: 0.72) : ChemverseTheme.cyan.withValues(alpha: 0.68), width: 1.4),
+lib\app\screens\dashboard_screen.dart:222:          Container(width: 28, height: 28, decoration: const BoxDecoration(shape: BoxShape.circle, color: ChemverseTheme.cyan, boxShadow: [BoxShadow(color: ChemverseTheme.cyan, blurRadius: 24, spreadRadius: 2)])),
+lib\app\screens\dashboard_screen.dart:223:          const Positioned(top: 28, right: 52, child: _OrbitalDot(color: ChemverseTheme.violet)),
+lib\app\screens\dashboard_screen.dart:224:          const Positioned(bottom: 24, left: 48, child: _OrbitalDot(color: ChemverseTheme.cyan)),
+lib\app\screens\dashboard_screen.dart:231:class _OrbitalDot extends StatelessWidget {
+lib\app\screens\dashboard_screen.dart:238:class _StatsRow extends StatelessWidget {
+lib\app\screens\dashboard_screen.dart:256:          _MetricCard(value: '${elements.length}', label: isPersian ? 'ÿπŸÜÿµÿ± ÿØÿ± ŸÖÿ¨ŸÖŸàÿπŸá' : 'Elements in dataset', icon: Icons.scatter_plot_rounded, color: ChemverseTheme.cyan),
+lib\app\screens\dashboard_screen.dart:257:          _MetricCard(value: '2', label: isPersian ? 'ÿ≤ÿ®ÿßŸÜ ÿ±ÿßÿ®ÿ∑' : 'Interface languages', icon: Icons.translate_rounded, color: ChemverseTheme.violet),
+lib\app\screens\dashboard_screen.dart:266:class _MetricCard extends StatelessWidget {
+lib\app\screens\dashboard_screen.dart:290:class _WorkspaceCard extends StatelessWidget {
+lib\app\screens\dashboard_screen.dart:322:class _FoundationNote extends StatelessWidget {
+lib\app\screens\dashboard_screen.dart:331:        const Icon(Icons.verified_outlined, color: ChemverseTheme.cyan),
+lib\app\screens\dashboard_screen.dart:339:class _ErrorPanel extends StatelessWidget {
+lib\core\database\app_database.dart:6:class CalculationHistories extends Table {
+lib\core\database\app_database.dart:14:class FavoriteElements extends Table {
+lib\core\database\app_database.dart:23:class SavedCompounds extends Table {
+lib\core\database\app_database.dart:31:class AppDatabase extends _$AppDatabase {
+lib\core\networking\pubchem_client.dart:5:class PubChemClient {
+lib\core\science\rational.dart:3:class Rational implements Comparable<Rational> {
+lib\core\theme\chemverse_theme.dart:3:class ChemverseTheme {
+lib\core\widgets\section_heading.dart:3:class SectionHeading extends StatelessWidget {
+lib\features\assistant\domain\assistant_models.dart:10:class AssistantStep {
+lib\features\assistant\domain\assistant_models.dart:29:class AssistantSource {
+lib\features\assistant\domain\assistant_models.dart:43:class ChemistryAssistantReply {
+lib\features\assistant\domain\chemistry_assistant_engine.dart:25:class ChemistryAssistantEngine {
+lib\features\assistant\domain\chemistry_knowledge_base.dart:3:class ChemistryKnowledgeEntry {
+lib\features\assistant\domain\chemistry_knowledge_base.dart:50:class ChemistryKnowledgeBase {
+lib\features\assistant\presentation\chemistry_assistant_screen.dart:18:class ChemistryAssistantScreen extends ConsumerStatefulWidget {
+lib\features\assistant\presentation\chemistry_assistant_screen.dart:33:class _ChemistryAssistantScreenState
+lib\features\assistant\presentation\chemistry_assistant_screen.dart:307:class _ChatEntry {
+lib\features\assistant\presentation\chemistry_assistant_screen.dart:320:class _WelcomePanel extends StatelessWidget {
+lib\features\assistant\presentation\chemistry_assistant_screen.dart:391:                  colors: [ChemverseTheme.cyan, ChemverseTheme.violet],
+lib\features\assistant\presentation\chemistry_assistant_screen.dart:397:                    color: ChemverseTheme.cyan.withValues(alpha: 0.2),
+lib\features\assistant\presentation\chemistry_assistant_screen.dart:478:class _CapabilityChip extends StatelessWidget {
+lib\features\assistant\presentation\chemistry_assistant_screen.dart:485:        avatar: Icon(icon, size: 16, color: ChemverseTheme.cyan),
+lib\features\assistant\presentation\chemistry_assistant_screen.dart:493:class _PromptTile extends StatelessWidget {
+lib\features\assistant\presentation\chemistry_assistant_screen.dart:510:                    size: 17, color: ChemverseTheme.cyan),
+lib\features\assistant\presentation\chemistry_assistant_screen.dart:523:class _DisclaimerCard extends StatelessWidget {
+lib\features\assistant\presentation\chemistry_assistant_screen.dart:531:          color: ChemverseTheme.amber.withValues(alpha: 0.08),
+lib\features\assistant\presentation\chemistry_assistant_screen.dart:532:          border: Border.all(color: ChemverseTheme.amber.withValues(alpha: 0.25)),
+lib\features\assistant\presentation\chemistry_assistant_screen.dart:539:                color: ChemverseTheme.amber, size: 18),
+lib\features\assistant\presentation\chemistry_assistant_screen.dart:552:class _ChatBubble extends StatelessWidget {
+lib\features\assistant\presentation\chemistry_assistant_screen.dart:583:                ? ChemverseTheme.cyan.withValues(
+lib\features\assistant\presentation\chemistry_assistant_screen.dart:593:                  ? ChemverseTheme.cyan.withValues(alpha: 0.27)
+lib\features\assistant\presentation\chemistry_assistant_screen.dart:614:class _AssistantReplyView extends StatelessWidget {
+lib\features\assistant\presentation\chemistry_assistant_screen.dart:637:                color: ChemverseTheme.cyan.withValues(alpha: 0.13),
+lib\features\assistant\presentation\chemistry_assistant_screen.dart:641:                  color: ChemverseTheme.cyan, size: 18),
+lib\features\assistant\presentation\chemistry_assistant_screen.dart:677:              color: ChemverseTheme.cyan,
+lib\features\assistant\presentation\chemistry_assistant_screen.dart:777:class _StepTile extends StatelessWidget {
+lib\features\assistant\presentation\chemistry_assistant_screen.dart:814:                  color: ChemverseTheme.cyan.withValues(alpha: 0.08),
+lib\features\assistant\presentation\chemistry_assistant_screen.dart:834:class _ReplyKindBadge extends StatelessWidget {
+lib\features\assistant\presentation\chemistry_assistant_screen.dart:845:        (isPersian ? 'ÿ¢ŸÖŸàÿ≤ÿ¥' : 'LEARN', ChemverseTheme.cyan),
+lib\features\assistant\presentation\chemistry_assistant_screen.dart:847:        (isPersian ? 'ÿπŸÜÿµÿ±' : 'ELEMENT', ChemverseTheme.violet),
+lib\features\assistant\presentation\chemistry_assistant_screen.dart:871:class _Composer extends StatelessWidget {
+lib\features\assistant\presentation\chemistry_assistant_screen.dart:944:                            color: ChemverseTheme.cyan,
+lib\features\assistant\presentation\chemistry_assistant_screen.dart:958:                        backgroundColor: ChemverseTheme.cyan,
+lib\features\assistant\presentation\chemistry_assistant_screen.dart:998:class _AssistantLoadError extends StatelessWidget {
+lib\features\assistant\presentation\chemistry_assistant_screen.dart:1017:                  size: 42, color: ChemverseTheme.amber),
+lib\features\calculators\domain\chemical_formula_parser.dart:3:class FormulaParseException implements Exception {
+lib\features\calculators\domain\chemical_formula_parser.dart:13:class ChemicalComposition {
+lib\features\calculators\domain\chemical_formula_parser.dart:23:class ChemicalFormulaParser {
+lib\features\calculators\domain\chemical_formula_parser.dart:122:class _SegmentParser {
+lib\features\calculators\domain\composition_calculator.dart:8:class EmpiricalFormulaResult {
+lib\features\calculators\domain\composition_calculator.dart:26:class MolecularFormulaResult {
+lib\features\calculators\domain\composition_calculator.dart:50:class CompositionCalculator {
+lib\features\calculators\domain\molar_mass_calculator.dart:5:class ElementMassUnavailableException implements Exception {
+lib\features\calculators\domain\molar_mass_calculator.dart:14:class ElementMassContribution {
+lib\features\calculators\domain\molar_mass_calculator.dart:28:class MolarMassResult {
+lib\features\calculators\domain\molar_mass_calculator.dart:36:class MolarMassCalculator {
+lib\features\calculators\presentation\scientific_tools_screen.dart:12:class ScientificToolsScreen extends ConsumerStatefulWidget {
+lib\features\calculators\presentation\scientific_tools_screen.dart:20:class _ScientificToolsScreenState extends ConsumerState<ScientificToolsScreen> {
+lib\features\calculators\presentation\scientific_tools_screen.dart:135:class _MolarMassCard extends StatelessWidget {
+lib\features\calculators\presentation\scientific_tools_screen.dart:150:          _ToolTitle(icon: Icons.scale_rounded, accent: ChemverseTheme.cyan, title: isPersian ? 'ŸÖÿ≠ÿßÿ≥ÿ®Ÿá‚Äå⁄Øÿ± ÿ¨ÿ±ŸÖ ŸÖŸàŸÑ€å' : 'Molar mass calculator', subtitle: isPersian ? 'Ÿæÿßÿ±ÿ≥ÿ± ⁄Øÿ±ŸàŸá‚ÄåŸáÿß€å ÿ™ŸàÿØÿ±ÿ™Ÿà Ÿà ÿ¢ÿ®‚ÄåŸæŸàÿ¥‚ÄåŸáÿß' : 'Nested groups and hydrate notation'),
+lib\features\calculators\presentation\scientific_tools_screen.dart:170:              decoration: BoxDecoration(color: ChemverseTheme.cyan.withValues(alpha: 0.09), borderRadius: BorderRadius.circular(15), border: Border.all(color: ChemverseTheme.cyan.withValues(alpha: 0.3))),
+lib\features\calculators\presentation\scientific_tools_screen.dart:174:                Text('${result!.molarMass.toDecimalString(places: 6)} g¬∑mol‚Åª¬π', textDirection: TextDirection.ltr, style: Theme.of(context).textTheme.headlineMedium?.copyWith(color: ChemverseTheme.cyan, fontWeight: FontWeight.w900)),
+lib\features\calculators\presentation\scientific_tools_screen.dart:184:                  Container(width: 34, height: 30, alignment: Alignment.center, decoration: BoxDecoration(color: ChemverseTheme.cyan.withValues(alpha: 0.10), borderRadius: BorderRadius.circular(8)), child: Text(item.symbol, style: const TextStyle(fontWeight: FontWeight.w800, color: ChemverseTheme.cyan))),
+lib\features\calculators\presentation\scientific_tools_screen.dart:197:class _EquationCard extends StatelessWidget {
+lib\features\calculators\presentation\scientific_tools_screen.dart:212:          _ToolTitle(icon: Icons.functions_rounded, accent: ChemverseTheme.violet, title: isPersian ? 'ŸÖŸàÿßÿ≤ŸÜŸá‚Äå⁄Øÿ± ŸÖÿπÿßÿØŸÑŸá' : 'Chemical equation balancer', subtitle: isPersian ? 'ÿ¨ÿ®ÿ± ÿÆÿ∑€å ÿØŸÇ€åŸÇ ÿ®ÿß ÿ∂ÿ±ÿß€åÿ® ÿµÿ≠€åÿ≠' : 'Exact rational linear algebra with integer coefficients'),
+lib\features\calculators\presentation\scientific_tools_screen.dart:224:          SizedBox(width: double.infinity, child: FilledButton.icon(onPressed: onBalance, icon: const Icon(Icons.balance_rounded), label: Text(isPersian ? 'ŸÖŸàÿßÿ≤ŸÜŸá ⁄©ŸÜ' : 'Balance equation'), style: FilledButton.styleFrom(backgroundColor: ChemverseTheme.violet, foregroundColor: Colors.white))),
+lib\features\calculators\presentation\scientific_tools_screen.dart:234:              decoration: BoxDecoration(color: ChemverseTheme.violet.withValues(alpha: 0.10), borderRadius: BorderRadius.circular(15), border: Border.all(color: ChemverseTheme.violet.withValues(alpha: 0.35))),
+lib\features\calculators\presentation\scientific_tools_screen.dart:238:                SelectableText(result!.balancedEquation, textDirection: TextDirection.ltr, style: Theme.of(context).textTheme.titleLarge?.copyWith(color: ChemverseTheme.violet, fontWeight: FontWeight.w900)),
+lib\features\calculators\presentation\scientific_tools_screen.dart:259:class _ToolTitle extends StatelessWidget {
+lib\features\calculators\presentation\scientific_tools_screen.dart:273:class _ErrorMessage extends StatelessWidget {
+lib\features\calculators\presentation\scientific_tools_screen.dart:280:class _AccuracyNotice extends StatelessWidget {
+lib\features\calculators\presentation\scientific_tools_screen.dart:288:          const Icon(Icons.rule_rounded, color: ChemverseTheme.cyan),
+lib\features\equation_balancer\domain\equation_balancer.dart:5:class EquationBalanceException implements Exception {
+lib\features\equation_balancer\domain\equation_balancer.dart:12:class BalancedSpecies {
+lib\features\equation_balancer\domain\equation_balancer.dart:18:class EquationBalanceResult {
+lib\features\equation_balancer\domain\equation_balancer.dart:42:class ChemicalEquationBalancer {
+lib\features\equation_balancer\domain\equation_balancer.dart:356:class _ParsedSpecies {
+lib\features\laboratory\domain\acid_base_calculator.dart:5:class AcidBaseCalculator {
+lib\features\laboratory\domain\beer_lambert_calculator.dart:7:class BeerLambertResult {
+lib\features\laboratory\domain\beer_lambert_calculator.dart:21:class BeerLambertCalculator {
+lib\features\laboratory\domain\calorimetry_calculator.dart:6:class CalorimetryResult {
+lib\features\laboratory\domain\calorimetry_calculator.dart:22:class CalorimetryCalculator {
+lib\features\laboratory\domain\ideal_gas_calculator.dart:5:class IdealGasCalculator {
+lib\features\laboratory\domain\scientific_unit_converter.dart:5:class ScientificUnit {
+lib\features\laboratory\domain\scientific_unit_converter.dart:24:class ScientificUnitConverter {
+lib\features\laboratory\domain\solution_calculator.dart:2:class SolutionCalculator {
+lib\features\laboratory\domain\solution_calculator.dart:66:class DilutionResult {
+lib\features\laboratory\domain\stoichiometry_calculator.dart:6:class StoichiometryCalculator {
+lib\features\laboratory\domain\stoichiometry_calculator.dart:71:class StoichiometryResult {
+lib\features\laboratory\domain\stoichiometry_calculator.dart:85:class TheoreticalProductYield {
+lib\features\laboratory\domain\thermodynamics_calculator.dart:4:/// ŒîG = ŒîH ‚àí TŒîS. This class does not fetch or invent reaction data.
+lib\features\laboratory\domain\thermodynamics_calculator.dart:5:class GibbsFreeEnergyResult {
+lib\features\laboratory\domain\thermodynamics_calculator.dart:23:class ThermodynamicsCalculator {
+lib\features\laboratory\presentation\advanced_laboratory_screen.dart:18:class AdvancedLaboratoryScreen extends ConsumerWidget {
+lib\features\laboratory\presentation\advanced_laboratory_screen.dart:39:class _LaboratoryWorkspace extends StatelessWidget {
+lib\features\laboratory\presentation\advanced_laboratory_screen.dart:69:                labelColor: ChemverseTheme.cyan,
+lib\features\laboratory\presentation\advanced_laboratory_screen.dart:71:                indicatorColor: ChemverseTheme.cyan,
+lib\features\laboratory\presentation\advanced_laboratory_screen.dart:94:class _StoichiometryPanel extends StatefulWidget {
+lib\features\laboratory\presentation\advanced_laboratory_screen.dart:103:class _StoichiometryPanelState extends State<_StoichiometryPanel> {
+lib\features\laboratory\presentation\advanced_laboratory_screen.dart:180:        accent: ChemverseTheme.cyan,
+lib\features\laboratory\presentation\advanced_laboratory_screen.dart:204:          accent: ChemverseTheme.violet,
+lib\features\laboratory\presentation\advanced_laboratory_screen.dart:206:          content: SelectableText(_reaction!.balancedEquation, textDirection: TextDirection.ltr, style: const TextStyle(fontWeight: FontWeight.w800, fontSize: 17, color: ChemverseTheme.violet)),
+lib\features\laboratory\presentation\advanced_laboratory_screen.dart:231:          accent: ChemverseTheme.cyan,
+lib\features\laboratory\presentation\advanced_laboratory_screen.dart:241:                  Text('${product.massGrams.toStringAsFixed(4)} g', textDirection: TextDirection.ltr, style: const TextStyle(color: ChemverseTheme.cyan, fontWeight: FontWeight.w800)),
+lib\features\laboratory\presentation\advanced_laboratory_screen.dart:252:class _SolutionPanel extends StatefulWidget {
+lib\features\laboratory\presentation\advanced_laboratory_screen.dart:261:class _SolutionPanelState extends State<_SolutionPanel> {
+lib\features\laboratory\presentation\advanced_laboratory_screen.dart:341:      _ModuleIntro(icon: Icons.water_drop_outlined, accent: ChemverseTheme.cyan, title: fa ? 'ŸÖÿ≠ÿßÿ≥ÿ®ÿßÿ™ ŸÖÿ≠ŸÑŸàŸÑ' : 'Solution calculations', description: fa ? 'ŸÖŸàŸÑÿßÿ±€åÿ™Ÿáÿå ÿ±ŸÇ€åŸÇ‚Äåÿ≥ÿßÿ≤€å Ÿà ÿ¨ÿ±ŸÖ ŸÖÿßÿØŸáŸî ŸÑÿßÿ≤ŸÖ ÿ®ÿ±ÿß€å ÿ™Ÿá€åŸáŸî ŸÖÿ≠ŸÑŸàŸÑ.' : 'Molarity, dilution, and solute mass required to prepare a solution.'),
+lib\features\laboratory\presentation\advanced_laboratory_screen.dart:345:      if (_molarity != null) _ResultSurface(accent: ChemverseTheme.cyan, title: fa ? 'ÿ∫ŸÑÿ∏ÿ™ ŸÖŸàŸÑÿßÿ±€å' : 'Molar concentration', content: Text('${_molarity!.toStringAsPrecision(6)} mol¬∑L‚Åª¬π', textDirection: TextDirection.ltr, style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w900, color: ChemverseTheme.cyan))),
+lib\features\laboratory\presentation\advanced_laboratory_screen.dart:351:      if (_dilution != null) _ResultSurface(accent: ChemverseTheme.violet, title: fa ? 'ÿ∫ŸÑÿ∏ÿ™ ŸÜŸáÿß€å€å Ÿà ÿßÿÆÿ™ŸÑÿßŸÅ ÿ≠ÿ¨ŸÖ ÿ™ÿß ÿÆÿ∑ ŸÜÿ¥ÿßŸÜŸá' : 'Final concentration & top-up volume difference', content: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+lib\features\laboratory\presentation\advanced_laboratory_screen.dart:352:        Text('${_dilution!.finalMolarity.toStringAsPrecision(6)} M', style: const TextStyle(fontSize: 20, color: ChemverseTheme.violet, fontWeight: FontWeight.w900)),
+lib\features\laboratory\presentation\advanced_laboratory_screen.dart:370:class _GasPanel extends StatefulWidget {
+lib\features\laboratory\presentation\advanced_laboratory_screen.dart:378:class _GasPanelState extends State<_GasPanel> {
+lib\features\laboratory\presentation\advanced_laboratory_screen.dart:441:      _ModuleIntro(icon: Icons.air_rounded, accent: ChemverseTheme.violet, title: fa ? 'ŸÇÿßŸÜŸàŸÜ ⁄Øÿßÿ≤ ÿß€åÿØŸá‚Äåÿ¢ŸÑ' : 'Ideal gas law', description: fa ? 'ÿßÿ≤ PV = nRT ÿßÿ≥ÿ™ŸÅÿßÿØŸá ⁄©ŸÜÿõ ÿ≥Ÿá ŸÖÿ™ÿ∫€åÿ± ÿ±ÿß Ÿàÿßÿ±ÿØ Ÿà ŸÖÿ™ÿ∫€åÿ± ⁄ÜŸáÿßÿ±ŸÖ ÿ±ÿß ÿßŸÜÿ™ÿÆÿßÿ® ⁄©ŸÜ.' : 'Use PV = nRT: enter three variables and select the fourth one to solve.'),
+lib\features\laboratory\presentation\advanced_laboratory_screen.dart:462:      if (_result != null) _ResultSurface(accent: ChemverseTheme.violet, title: labels[_target]!, content: Text(_result!.toStringAsPrecision(8), textDirection: TextDirection.ltr, style: const TextStyle(color: ChemverseTheme.violet, fontSize: 23, fontWeight: FontWeight.w900))),
+lib\features\laboratory\presentation\advanced_laboratory_screen.dart:468:class _AcidBasePanel extends StatefulWidget {
+lib\features\laboratory\presentation\advanced_laboratory_screen.dart:478:class _AcidBasePanelState extends State<_AcidBasePanel> {
+lib\features\laboratory\presentation\advanced_laboratory_screen.dart:592:class _UnitConversionPanel extends StatefulWidget {
+lib\features\laboratory\presentation\advanced_laboratory_screen.dart:601:class _UnitConversionPanelState extends State<_UnitConversionPanel> {
+lib\features\laboratory\presentation\advanced_laboratory_screen.dart:665:        accent: ChemverseTheme.cyan,
+lib\features\laboratory\presentation\advanced_laboratory_screen.dart:731:          accent: ChemverseTheme.cyan,
+lib\features\laboratory\presentation\advanced_laboratory_screen.dart:737:              color: ChemverseTheme.cyan,
+lib\features\laboratory\presentation\advanced_laboratory_screen.dart:756:class _Molecule2dPanel extends StatefulWidget {
+lib\features\laboratory\presentation\advanced_laboratory_screen.dart:764:class _Molecule2dPanelState extends State<_Molecule2dPanel> {
+lib\features\laboratory\presentation\advanced_laboratory_screen.dart:771:      _ModuleIntro(icon: Icons.hub_outlined, accent: ChemverseTheme.violet, title: fa ? 'ŸÜŸÖÿß€åÿ¥⁄Øÿ± ÿ≥ÿßÿÆÿ™ÿßÿ± ŸÖŸàŸÑ⁄©ŸàŸÑ€å ÿØŸàÿ®ÿπÿØ€å' : '2D molecular structure viewer', description: fa ? 'ÿ±ÿ≥ŸÖ ÿ®ÿ±ÿØÿßÿ±€å ÿ≥ÿ®⁄©ÿå ÿ®ÿØŸàŸÜ ŸÖŸàÿ™Ÿàÿ± ÿ≥Ÿá‚Äåÿ®ÿπÿØ€åÿå ŸÖÿØŸÑ‚ÄåŸáÿß€å ÿ≥ŸÜ⁄Ø€åŸÜ €åÿß Ÿàÿßÿ®ÿ≥ÿ™⁄Ø€å ⁄Øÿ±ÿßŸÅ€å⁄©€å ÿÆÿßÿ±ÿ¨€å.' : 'Lightweight vector drawings with no 3D engine, heavy models, or external graphics dependency.'),
+lib\features\laboratory\presentation\advanced_laboratory_screen.dart:806:        Container(padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 7), decoration: BoxDecoration(color: ChemverseTheme.violet.withValues(alpha: 0.13), borderRadius: BorderRadius.circular(11)), child: Text(_selected.formula, textDirection: TextDirection.ltr, style: const TextStyle(color: ChemverseTheme.violet, fontWeight: FontWeight.w900))),
+lib\features\laboratory\presentation\advanced_laboratory_screen.dart:822:class Molecule2D {
+lib\features\laboratory\presentation\advanced_laboratory_screen.dart:838:class MoleculeAtom2D {
+lib\features\laboratory\presentation\advanced_laboratory_screen.dart:845:class MoleculeBond2D {
+lib\features\laboratory\presentation\advanced_laboratory_screen.dart:861:class _MoleculePainter extends CustomPainter {
+lib\features\laboratory\presentation\advanced_laboratory_screen.dart:924:class _PanelScroll extends StatelessWidget {
+lib\features\laboratory\presentation\advanced_laboratory_screen.dart:940:class _ModuleIntro extends StatelessWidget {
+lib\features\laboratory\presentation\advanced_laboratory_screen.dart:958:class _SubsectionTitle extends StatelessWidget {
+lib\features\laboratory\presentation\advanced_laboratory_screen.dart:965:class _InputSpec {
+lib\features\laboratory\presentation\advanced_laboratory_screen.dart:971:class _InputPair extends StatelessWidget {
+lib\features\laboratory\presentation\advanced_laboratory_screen.dart:988:class _ResultSurface extends StatelessWidget {
+lib\features\laboratory\presentation\advanced_laboratory_screen.dart:1003:class _ErrorSurface extends StatelessWidget {
+lib\features\laboratory\presentation\advanced_laboratory_screen.dart:1010:class _LegendDot extends StatelessWidget {
+lib\features\learning\data\learning_progress_store.dart:5:abstract interface class LearningProgressStorage {
+lib\features\learning\data\learning_progress_store.dart:10:class SharedPreferencesLearningProgressStorage
+lib\features\learning\data\learning_progress_store.dart:25:class LearningProgress {
+lib\features\learning\data\learning_progress_store.dart:41:class LearningProgressStore {
+lib\features\learning\domain\element_quiz_engine.dart:13:class ElementQuizQuestion {
+lib\features\learning\domain\element_quiz_engine.dart:31:/// scientific property is inferred or fabricated by this class.
+lib\features\learning\domain\element_quiz_engine.dart:32:class ElementQuizEngine {
+lib\features\learning\presentation\learning_flashcards_panel.dart:8:class LearningFlashcardsPanel extends StatelessWidget {
+lib\features\learning\presentation\learning_flashcards_panel.dart:80:                      color: ChemverseTheme.cyan.withValues(alpha: 0.35),
+lib\features\learning\presentation\learning_flashcards_panel.dart:130:class _RevealedElement extends StatelessWidget {
+lib\features\learning\presentation\learning_flashcards_panel.dart:180:class _HiddenElement extends StatelessWidget {
+lib\features\learning\presentation\learning_flashcards_panel.dart:198:              color: ChemverseTheme.cyan,
+lib\features\learning\presentation\learning_flashcards_panel.dart:222:              color: ChemverseTheme.cyan,
+lib\features\learning\presentation\learning_flashcards_panel.dart:230:class _FlashcardFact extends StatelessWidget {
+lib\features\learning\presentation\learning_home_panel.dart:7:class LearningHomePanel extends StatelessWidget {
+lib\features\learning\presentation\learning_home_panel.dart:47:              color: ChemverseTheme.cyan.withValues(alpha: 0.2),
+lib\features\learning\presentation\learning_home_panel.dart:57:                    color: ChemverseTheme.cyan,
+lib\features\learning\presentation\learning_home_panel.dart:63:                      color: ChemverseTheme.cyan,
+lib\features\learning\presentation\learning_home_panel.dart:97:                accent: ChemverseTheme.mint,
+lib\features\learning\presentation\learning_home_panel.dart:109:                accent: ChemverseTheme.violet,
+lib\features\learning\presentation\learning_home_panel.dart:128:                  accent: ChemverseTheme.violet,
+lib\features\learning\presentation\learning_home_panel.dart:136:                  accent: ChemverseTheme.cyan,
+lib\features\learning\presentation\learning_home_panel.dart:207:class _StudyModeCard extends StatelessWidget {
+lib\features\learning\presentation\learning_home_panel.dart:291:class _DatasetFootnote extends StatelessWidget {
+lib\features\learning\presentation\learning_home_panel.dart:322:            color: ChemverseTheme.mint,
+lib\features\learning\presentation\learning_home_panel.dart:340:class _ProgressMetric extends StatelessWidget {
+lib\features\learning\presentation\learning_quiz_panel.dart:9:class LearningQuizPanel extends StatelessWidget {
+lib\features\learning\presentation\learning_quiz_panel.dart:81:                    color: ChemverseTheme.cyan,
+lib\features\learning\presentation\learning_quiz_panel.dart:238:class _AnswerOption extends StatelessWidget {
+lib\features\learning\presentation\learning_quiz_panel.dart:259:        ? ChemverseTheme.mint
+lib\features\learning\presentation\learning_quiz_panel.dart:260:        : (reveal && selected ? theme.colorScheme.error : ChemverseTheme.cyan);
+lib\features\learning\presentation\learning_quiz_panel.dart:308:                      color: ChemverseTheme.mint)
+lib\features\learning\presentation\learning_quiz_panel.dart:313:                      color: ChemverseTheme.cyan),
+lib\features\learning\presentation\learning_quiz_panel.dart:323:class _ExplanationSurface extends StatelessWidget {
+lib\features\learning\presentation\learning_quiz_panel.dart:335:    final color = isCorrect ? ChemverseTheme.mint : Theme.of(context).colorScheme.error;
+lib\features\learning\presentation\learning_result_panel.dart:7:class LearningResultPanel extends StatelessWidget {
+lib\features\learning\presentation\learning_result_panel.dart:30:        ? ChemverseTheme.mint
+lib\features\learning\presentation\learning_result_panel.dart:31:        : (percent >= 50 ? ChemverseTheme.cyan : ChemverseTheme.violet);
+lib\features\learning\presentation\learning_studio_screen.dart:18:class LearningStudioScreen extends ConsumerStatefulWidget {
+lib\features\learning\presentation\learning_studio_screen.dart:35:class _LearningStudioScreenState extends ConsumerState<LearningStudioScreen> {
+lib\features\learning\presentation\learning_studio_screen.dart:257:class _LearningError extends StatelessWidget {
+lib\features\orbitals\presentation\orbital_atlas_card.dart:9:class OrbitalAtlasCard extends StatefulWidget {
+lib\features\orbitals\presentation\orbital_atlas_card.dart:17:class _OrbitalAtlasCardState extends State<OrbitalAtlasCard> {
+lib\features\orbitals\presentation\orbital_atlas_card.dart:82:                  positive: ChemverseTheme.cyan,
+lib\features\orbitals\presentation\orbital_atlas_card.dart:83:                  negative: ChemverseTheme.violet,
+lib\features\orbitals\presentation\orbital_atlas_card.dart:105:class _OrbitalPainter extends CustomPainter {
+lib\features\orbitals\presentation\orbital_atlas_card.dart:243:abstract final class ThemeColor {
+lib\features\periodic_table\data\element_repository.dart:10:class ElementRepository {
+lib\features\periodic_table\data\element_repository.dart:35:    final classificationScheme = root['classificationScheme'];
+lib\features\periodic_table\data\element_repository.dart:36:    final classificationNote = root['classificationNote'];
+lib\features\periodic_table\data\element_repository.dart:39:        classificationScheme is! String || classificationScheme.trim().isEmpty ||
+lib\features\periodic_table\data\element_repository.dart:40:        classificationNote is! String || classificationNote.trim().isEmpty) {
+lib\features\periodic_table\data\element_repository.dart:47:      classificationScheme: classificationScheme,
+lib\features\periodic_table\data\element_repository.dart:48:      classificationNote: classificationNote,
+lib\features\periodic_table\domain\element.dart:3:class ChemicalElement {
+lib\features\periodic_table\domain\element_catalog.dart:3:/// Centralized search, classification, and filtering rules for the element
+lib\features\periodic_table\domain\element_catalog.dart:4:/// catalogue. The current teaching classification is mutually exclusive:
+lib\features\periodic_table\domain\element_catalog.dart:6:/// a separate class. Borderline elements follow the bundled category dataset.
+lib\features\periodic_table\domain\element_catalog.dart:18:class ElementCatalog {
+lib\features\periodic_table\domain\element_catalog.dart:21:  static const String classificationScheme = 'CHEMVERSE teaching scheme v1';
+lib\features\periodic_table\domain\element_dataset.dart:4:class ElementDataset {
+lib\features\periodic_table\domain\element_dataset.dart:8:    required this.classificationScheme,
+lib\features\periodic_table\domain\element_dataset.dart:9:    required this.classificationNote,
+lib\features\periodic_table\domain\element_dataset.dart:16:  final String classificationScheme;
+lib\features\periodic_table\domain\element_dataset.dart:17:  final String classificationNote;
+lib\features\periodic_table\domain\element_dataset_validator.dart:4:class ElementDatasetValidator {
+lib\features\periodic_table\domain\ion_electron_calculator.dart:3:class IonElectronResult {
+lib\features\periodic_table\domain\scientific_value.dart:12:class ScientificValue<T> {
+lib\features\periodic_table\domain\scientific_value.dart:42:class ScientificSource {
+lib\features\periodic_table\presentation\ion_electron_calculator_card.dart:6:class IonElectronCalculatorCard extends StatefulWidget {
+lib\features\periodic_table\presentation\ion_electron_calculator_card.dart:21:class _IonElectronCalculatorCardState extends State<IonElectronCalculatorCard> {
+lib\features\periodic_table\presentation\periodic_table_controls.dart:8:class FilterStrip extends StatelessWidget {
+lib\features\periodic_table\presentation\periodic_table_controls.dart:71:class CatalogSummary extends StatelessWidget {
+lib\features\periodic_table\presentation\periodic_table_controls.dart:105:class SummaryPill extends StatelessWidget {
+lib\features\periodic_table\presentation\periodic_table_controls.dart:120:            Icon(icon, size: 15, color: ChemverseTheme.cyan),
+lib\features\periodic_table\presentation\periodic_table_controls.dart:138:      _ => ChemverseTheme.cyan,
+lib\features\periodic_table\presentation\periodic_table_controls.dart:158:class TableAttributeFilters extends StatelessWidget {
+lib\features\periodic_table\presentation\periodic_table_controls.dart:233:class _CompactIntFilter extends StatelessWidget {
+lib\features\periodic_table\presentation\periodic_table_controls.dart:276:class DatasetProvenanceCard extends StatelessWidget {
+lib\features\periodic_table\presentation\periodic_table_controls.dart:293:          border: Border.all(color: ChemverseTheme.cyan.withValues(alpha: 0.14)),
+lib\features\periodic_table\presentation\periodic_table_controls.dart:303:                Icon(Icons.verified_outlined, size: 16, color: ChemverseTheme.cyan),
+lib\features\periodic_table\presentation\periodic_table_controls.dart:322:                  : dataset.classificationNote,
+lib\features\periodic_table\presentation\periodic_table_element_views.dart:10:class ElementList extends StatelessWidget {
+lib\features\periodic_table\presentation\periodic_table_element_views.dart:58:              selectedTileColor: ChemverseTheme.cyan.withValues(alpha: 0.07),
+lib\features\periodic_table\presentation\periodic_table_element_views.dart:94:                  color: compared ? ChemverseTheme.cyan : Theme.of(context).hintColor,
+lib\features\periodic_table\presentation\periodic_table_element_views.dart:105:class ComparisonPanel extends StatelessWidget {
+lib\features\periodic_table\presentation\periodic_table_element_views.dart:206:class CompareValue extends StatelessWidget {
+lib\features\periodic_table\presentation\periodic_table_element_views.dart:224:class ElementDetails extends StatelessWidget {
+lib\features\periodic_table\presentation\periodic_table_element_views.dart:421:class NotYetAvailableNote extends StatelessWidget {
+lib\features\periodic_table\presentation\periodic_table_element_views.dart:451:class DataNote extends StatelessWidget {
+lib\features\periodic_table\presentation\periodic_table_grid.dart:7:class PeriodicGrid extends StatelessWidget {
+lib\features\periodic_table\presentation\periodic_table_grid.dart:158:                              color: ChemverseTheme.cyan,
+lib\features\periodic_table\presentation\periodic_table_grid.dart:193:class ElementTile extends StatelessWidget {
+lib\features\periodic_table\presentation\periodic_table_grid.dart:235:                      ? ChemverseTheme.cyan
+lib\features\periodic_table\presentation\periodic_table_grid.dart:242:                          color: ChemverseTheme.cyan.withValues(alpha: 0.12),
+lib\features\periodic_table\presentation\periodic_table_grid.dart:255:                      color: isSelected ? ChemverseTheme.cyan : Theme.of(context).hintColor,
+lib\features\periodic_table\presentation\periodic_table_grid.dart:267:                        color: isSelected ? ChemverseTheme.cyan : color,
+lib\features\periodic_table\presentation\periodic_table_screen.dart:14:class PeriodicTableScreen extends ConsumerStatefulWidget {
+lib\features\periodic_table\presentation\periodic_table_screen.dart:23:class _PeriodicTableScreenState extends ConsumerState<PeriodicTableScreen> {
+lib\features\periodic_table\presentation\spectrum_reference_card.dart:4:class SpectrumReferenceCard extends StatelessWidget {
+lib\l10n\app_localizations.dart:65:abstract class AppLocalizations {
+lib\l10n\app_localizations.dart:384:  /// **'Practice basis: {elementCount} element records in the local CHEMVERSE dataset. Group, period, and block prompts use the same versioned classification.'**
+lib\l10n\app_localizations.dart:857:class _AppLocalizationsDelegate
+lib\l10n\app_localizations_en.dart:11:class AppLocalizationsEn extends AppLocalizations {
+lib\l10n\app_localizations_en.dart:163:    return 'Practice basis: $elementCount element records in the local CHEMVERSE dataset. Group, period, and block prompts use the same versioned classification.';
+lib\l10n\app_localizations_fa.dart:11:class AppLocalizationsFa extends AppLocalizations {
+========== ION CALCULATOR ==========
+lib\features\assistant\domain\chemistry_assistant_engine.dart:2115:      final result = IonElectronCalculator.calculate(element, charge);
+lib\features\periodic_table\presentation\ion_electron_calculator_card.dart:6:class IonElectronCalculatorCard extends StatefulWidget {
+lib\features\periodic_table\presentation\ion_electron_calculator_card.dart:7:  const IonElectronCalculatorCard({
+lib\features\periodic_table\presentation\ion_electron_calculator_card.dart:17:  State<IonElectronCalculatorCard> createState() =>
+lib\features\periodic_table\presentation\ion_electron_calculator_card.dart:18:      _IonElectronCalculatorCardState();
+lib\features\periodic_table\presentation\ion_electron_calculator_card.dart:21:class _IonElectronCalculatorCardState extends State<IonElectronCalculatorCard> {
+lib\features\periodic_table\presentation\periodic_table_element_views.dart:400:                IonElectronCalculatorCard(
+========== ENGINE 1432 ==========
+      );
+    }
+
+    final empiricalFormula = empiricalMatch.group(1)!;
+    final rawMass = double.tryParse(massMatch.group(1)!);
+    final massUnit = massMatch.group(2)!.toLowerCase().replaceAll(RegExp(r'\s+'), '');
+    if (rawMass == null || !rawMass.isFinite || rawMass <= 0) {
+      return _molecularFormulaInputError();
+    }
+    final massInGramsPerMol = massUnit == 'kg/mol' ? rawMass * 1000 : rawMass;
+    try {
+      final result = _compositionCalculator.molecularFormulaFromEmpirical(
+        empiricalFormula: empiricalFormula,
+        molecularMolarMassGPerMol: massInGramsPerMol,
+      );
+      final empiricalMass = result.empiricalMolarMass.toStringAsPrecision(7);
+      final ratio = result.massRatio.toStringAsPrecision(7);
+      final suppliedMass = result.suppliedMolecularMolarMass.toStringAsPrecision(7);
+      return ChemistryAssistantReply(
+        kind: AssistantReplyKind.calculation,
+        titleEn: 'Molecular formula: ${result.formula}',
+        titleFa: 'U?OÒU.U^U, U.U^U,UcU^U,UO: ${result.formula}',
+        summaryEn: 'The inferred molecular formula is ${result.formula} (factor ${result.multiplier}).',
+        summaryFa: 'U?OÒU.U^U, U.U^U,UcU^U,UO OO3O¶U+O"OO˙É?OO'O_Uÿ ${result.formula} OO3O¶ (OOÒUOO" ${result.multiplier}).',
+        steps: [
+          AssistantStep(
+            titleEn: 'Calculate empirical formula mass',
+            titleFa: 'U.O-OO3O"UÿU" O™OÒU. U?OÒU.U^U, O¶O™OÒO"UO',
+            bodyEn: 'M($empiricalFormula) = $empiricalMass gA˙molÉ?ØA1.',
+            bodyFa: 'M($empiricalFormula) = $empiricalMass gA˙molÉ?ØA1.',
+          ),
+          AssistantStep(
+            titleEn: 'Find the integer multiplier',
+            titleFa: 'UOOU?O¶U+ OOÒUOO" OÊO-UOO-',
+            bodyEn: 'Divide the supplied molecular molar mass by the empirical formula mass.',
+            bodyFa: 'O™OÒU. U.U^U,UO U.U^U,UcU^U,UOU? U^OÒU^O_UO OÒO O"OÒ O™OÒU. U?OÒU.U^U, O¶O™OÒO"UO O¶U,O3UOU. UcU+.',
+            formula: 'k = M(molecular) / M(empirical) = $suppliedMass / $empiricalMass É%^ $ratio',
+          ),
+          AssistantStep(
+            titleEn: 'Multiply every empirical subscript',
+            titleFa: 'OOÒO" UÿU.UÿU" O˝UOOÒU+U^UOO3É?OUÿOUO U?OÒU.U^U, O¶O™OÒO"UO',
+            bodyEn: 'Multiply every atom count by $k to obtain ${result.formula}.',
+            bodyFa: 'O¶O1O_OO_ OO¶U.É?OUÿOUO UÿOÒ O1U+OÊOÒ OÒO O_OÒ $k OOÒO" UcU+ O¶O ${result.formula} O"UÿÉ?OO_O3O¶ OõUOO_.',
+            formula: 'Molecular formula = (${empiricalFormula}) A- $k = ${result.formula}',
+          ),
+        ],
+        notesEn: [
+          'The result is an inference based on the supplied molar mass, not an independent measurement. The integer factor is accepted only within 0.5% relative tolerance (with a 0.01 minimum absolute tolerance).',
+          'The supplied molar mass and the empirical formula must refer to the same substance and chemical form.',
+        ],
+        notesFa: [
+          'U+O¶UOO™Uÿ O"OÒ U_OUOUÿU" O™OÒU. U.U^U,UO U^OOÒO_O'O_Uÿ OO3O¶U+O"OO˙ O'O_Uÿ U^ OU+O_OO˝UÿÉ?OU_UOOÒUO U.O3O¶U,U, U.O-O3U^O" U+U.UOÉ?OO'U^O_. OOÒUOO" OÊO-UOO- U?U,O˙ O"O O¶U,U^OÒOU+O3 U+O3O"UO U¯UÆUÊU¶ (U^ O-O_OU,U, O¶U,U^OÒOU+O3 U.O˙U,U, U¯UÆU¯UÒ) U_O¯UOOÒU?O¶Uÿ U.UOÉ?OO'U^O_.',
+          'O™OÒU. U.U^U,UO U^OOÒO_O'O_Uÿ U^ U?OÒU.U^U, O¶O™OÒO"UO O"OUOO_ O"Uÿ UOUc U.OO_Uÿ U^ UOUc O'UcU, O'UOU.UOOUOUO O¶O1U,U, O_OO'O¶Uÿ O"OO'U+O_.',
+        ],
+        sources: [_ciaawSource],
+      );
+    } on ElementMassUnavailableException catch (error) {
+      return ChemistryAssistantReply(
+        kind: AssistantReplyKind.clarification,
+        titleEn: 'A standard atomic weight is unavailable',
+        titleFa: 'U^O˝U+ OO¶U.UO OO3O¶OU+O_OOÒO_ U.U^O™U^O_ U+UOO3O¶',
+        summaryEn: 'No CIAAW standard atomic weight is bundled for ${error.symbol}; the calculation will not substitute a representative nuclide mass.',
+        summaryFa: 'U^O˝U+ OO¶U.UO OO3O¶OU+O_OOÒO_ CIAAW O"OÒOUO ${error.symbol} O_OÒ O_OO_UÿU" U.O-U,UO U.U^O™U^O_ U+UOO3O¶O> O™OÒU. U+U^UcU,UOO_ U+U.OUOU+O_Uÿ O™OUOU_O˝UOU+ OõU+ U+U.UOÉ?OO'U^O_.',
+        sources: [_ciaawSource],
+      );
+========== ENGINE 2115 ==========
+          AssistantStep(
+            titleEn: 'Model',
+            titleFa: 'U.O_U,',
+            bodyEn: 'Substitute the three known values into the ideal gas equation and solve for the unknown.',
+            bodyFa: 'O3Uÿ U.U,O_OOÒ U.O1U,U^U. OÒO O_OÒ U.O1OO_U,UÿU" U_OO˝ OUOO_UÿÉ?OOõU, U,OÒOOÒ O"O_Uÿ U^ U.O™UÿU^U, OÒO O-U, UcU+.',
+            formula: 'PV = nRT',
+          ),
+          AssistantStep(
+            titleEn: 'Unit convention',
+            titleFa: 'U,OÒOOÒO_OO_ UOUcOUÿO',
+            bodyEn: 'P in kPa, V in L, n in mol, T in K; R = ${IdealGasCalculator.gasConstant} kPaA˙LA˙molÉ?ØA1A˙KÉ?ØA1.',
+            bodyFa: 'P O"OÒ O-O3O" kPaOO V O"OÒ O-O3O" LOO n O"OÒ O-O3O" mol U^ T O"OÒ O-O3O" KO> U.U,O_OOÒ R O"OÒOO"OÒ ${IdealGasCalculator.gasConstant} OO3O¶.',
+          ),
+        ],
+        notesEn: ['The ideal-gas model may be inaccurate at high pressure or near condensation.'],
+        notesFa: ['U.O_U, U_OO˝ OUOO_UÿÉ?OOõU, U.U.UcU+ OO3O¶ O_OÒ U?O'OOÒ O"OU,O UOO U+O˝O_UOUc U.UOO1OU+ O_U,O¶ UcOU?UO U+O_OO'O¶Uÿ O"OO'O_.'],
+      );
+    } on ArgumentError {
+      return _gasSyntaxReply();
+    } on Exception {
+      return _gasSyntaxReply();
+    }
+  }
+
+  ChemistryAssistantReply? _tryIonElectronCount(String question) {
+    final normalizedIon = _normalizeNumerals(question)
+        .replaceAll('A1', '1')
+        .replaceAll('A˝', '2')
+        .replaceAll('A3', '3')
+        .replaceAll('É?ß', '+')
+        .replaceAll('É?Ø', '-');
+    final matches = RegExp(r'([A-Z][a-z]?)(?:\^?([1-3])?([+-]))')
+        .allMatches(normalizedIon)
+        .toList(growable: false);
+    if (matches.isEmpty) return null;
+
+    final match = matches.last;
+    final symbol = match.group(1)!;
+    final element = _elementBySymbol[symbol];
+    if (element == null) return null;
+    final magnitude = int.tryParse(match.group(2) ?? '') ?? 1;
+    final sign = match.group(3) == '+' ? 1 : -1;
+    final charge = magnitude * sign;
+    try {
+      final result = IonElectronCalculator.calculate(element, charge);
+      final chargeText = '${symbol}${magnitude == 1 ? '' : magnitude}${sign > 0 ? '+' : '-'}';
+      return ChemistryAssistantReply(
+        kind: AssistantReplyKind.calculation,
+        titleEn: 'Electron count for $chargeText',
+        titleFa: 'O¶O1O_OO_ OU,UcO¶OÒU^U+É?OUÿOUO $chargeText',
+        summaryEn: '$chargeText has ${result.electronCount} electron(s).',
+        summaryFa: 'U_U^U+UÿU" $chargeText O_OOÒOUO ${result.electronCount} OU,UcO¶OÒU^U+ OO3O¶.',
+        steps: [
+          AssistantStep(
+            titleEn: 'Atomic number',
+            titleFa: 'O1O_O_ OO¶U.UO',
+            bodyEn: 'Z = ${element.atomicNumber}',
+            bodyFa: 'Z = ${element.atomicNumber}',
+          ),
+          AssistantStep(
+            titleEn: 'Apply the charge',
+            titleFa: 'OO1U.OU, O"OOÒ OU,UcO¶OÒUOUcUO',
+            bodyEn: 'A positive charge means electrons were removed; a negative charge means electrons were added.',
+            bodyFa: 'O"OOÒ U.OÆO"O¶ UOO1U+UO OU,UcO¶OÒU^U+ OO˝ O_O3O¶ OÒU?O¶Uÿ U^ O"OOÒ U.U+U?UO UOO1U+UO OU,UcO¶OÒU^U+ OOOU?Uÿ O'O_Uÿ OO3O¶.',
+            formula: 'NÉ,` = Z É^' q = ${element.atomicNumber} É^' ($charge) = ${result.electronCount}',
+          ),
+        ],
+        notesEn: ['This is an electron-count calculation only. It does not establish that the ion is stable or common in ordinary conditions.'],
+        notesFa: ['OUOU+ U?U,O˙ U.O-OO3O"UÿU" O¶O1O_OO_ OU,UcO¶OÒU^U+ OO3O¶ U^ U_OUOO_OOÒUO UOO OÒOUOO™É?OO"U^O_U+ UOU^U+ OÒO O_OÒ O'OÒOUOO˙ U.O1U.U^U, OOÆO"OO¶ U+U.UOÉ?OUcU+O_.'],
+        sources: [_iupacSource],
+      );
+    } on Exception {
+      return const ChemistryAssistantReply(
+        kind: AssistantReplyKind.clarification,
+        titleEn: 'Unsupported ionic charge',
+        titleFa: 'O"OOÒ UOU^U+UO U_O'O¶UOO"OU+UOÉ?OU+O'O_Uÿ',
+        summaryEn: 'The current quick ion tool supports charges from É^'3 to +3. Check the symbol and charge notation.',
+        summaryFa: 'OO"O˝OOÒ O3OÒUOO1 UOU^U+ O_OÒ O-OU, O-OOOÒ O"OOÒUÿOUO É^'U3 O¶O +U3 OÒO U_O'O¶UOO"OU+UO U.UOÉ?OUcU+O_. U+U.OO_ U^ O'UOU^UÿU" U+U^O'O¶U+ O"OOÒ OÒO O"OÒOÒO3UO UcU+.',
+      );
+    }
+  }
+
+  ChemistryAssistantReply? _tryElementLookup(String question) {
+    final query = _normalize(question);
+    var candidate = _normalizeNumerals(question.trim());
+    candidate = candidate.replaceFirst(
+      RegExp(r'^(?:what is|tell me about|element|about|O1U+OÊOÒ|O_OÒO"OOÒUÿ(?:UO|U")?|U.O1OÒU?UO)\s*[:ã¨s]?\s*', caseSensitive: false),
+      '',
+    ).trim();
+    final atomicNumberMatch = RegExp(r'^(?:z\s*[:=]\s*)?(\d{1,3})$').firstMatch(candidate);
+========== EQUATION BALANCER ==========
+        final pivotColumn = pivotColumns[row];
+        var value = Rational.fromInt(0);
+        for (var column = pivotColumn + 1; column < columnCount; column++) {
+          value += matrix[row][column] * solution[column];
+        }
+        solution[pivotColumn] = -value;
+      }
+      if (solution.any((value) => value.isZero)) return;
+      final allPositive = solution.every((value) => value.isPositive);
+      final allNegative = solution.every((value) => value.isNegative);
+      if (!allPositive && !allNegative) return;
+      final positive = allNegative ? solution.map((value) => -value).toList() : solution;
+      var commonDenominator = BigInt.one;
+      for (final value in positive) {
+        commonDenominator = _lcm(commonDenominator, value.denominator);
+      }
+      final integers = positive
+          .map((value) => value.numerator * (commonDenominator ~/ value.denominator))
+          .toList();
+      var divisor = BigInt.zero;
+      for (final value in integers) {
+        divisor = _gcd(divisor, value);
+      }
+      const maxSafeInteger = 9007199254740991;
+      final maximum = BigInt.from(maxSafeInteger);
+      if (integers.any((value) => (value ~/ divisor).abs() > maximum)) {
+        return;
+      }
+      final normalized = integers
+          .map((value) => (value ~/ divisor).toInt())
+          .toList(growable: false);
+      final sum = normalized.fold<BigInt>(
+        BigInt.zero,
+        (total, value) => total + BigInt.from(value),
+      );
+      if (bestSum == null || sum < bestSum!) {
+        best = normalized;
+        bestSum = sum;
+      }
+    }
+
+    search(0);
+    if (best == null) {
+      throw const EquationBalanceException(
+        'Could not find a strictly positive integer balance. Check formulas, charges, and reaction products.',
+      );
+    }
+    return best;
+  }
+
+  static BigInt _gcd(BigInt a, BigInt b) {
+    var x = a.abs();
+    var y = b.abs();
+    while (y != BigInt.zero) {
+      final remainder = x % y;
+      x = y;
+      y = remainder;
+    }
+    return x == BigInt.zero ? BigInt.one : x;
+  }
+
+  static BigInt _lcm(BigInt a, BigInt b) => (a ~/ _gcd(a, b)) * b;
+  static bool _isUppercase(String value) => value.codeUnitAt(0) >= 65 && value.codeUnitAt(0) <= 90;
+  static bool _isFormulaEnd(String value) =>
+      (value.codeUnitAt(0) >= 48 && value.codeUnitAt(0) <= 57) ||
+========== SCREEN THEME ==========
+import 'dart:async';
+import 'dart:ui' show FontFeature;
+
+import 'package:flutter/foundation.dart' show FlutterError, FlutterErrorDetails;
+import 'package:flutter/services.dart' show Clipboard, ClipboardData;
+import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:url_launcher/url_launcher.dart';
+
+import '../../../core/theme/chemverse_theme.dart';
+import '../../../l10n/app_localizations.dart';
+import '../../periodic_table/data/element_providers.dart';
+import '../domain/assistant_models.dart';
+import '../domain/chemistry_assistant_engine.dart';
+
+enum _AssistantMenuAction { locale, theme, clear }
+
+class ChemistryAssistantScreen extends ConsumerStatefulWidget {
+  const ChemistryAssistantScreen({
+    required this.onToggleLocale,
+    required this.onToggleTheme,
+    super.key,
+  });
+
+  final VoidCallback onToggleLocale;
+  final VoidCallback onToggleTheme;
+
+  @override
+  ConsumerState<ChemistryAssistantScreen> createState() =>
+      _ChemistryAssistantScreenState();
+}
+
+class _ChemistryAssistantScreenState
+    extends ConsumerState<ChemistryAssistantScreen> {
+  final TextEditingController _inputController = TextEditingController();
+  final ScrollController _scrollController = ScrollController();
+  final List<_ChatEntry> _entries = [];
+  ChemistryAssistantEngine? _engine;
+  bool _sending = false;
+
+  bool get _isPersian =>
+      Localizations.localeOf(context).languageCode == 'fa';
+
+  @override
+  void dispose() {
+    _inputController.dispose();
+    _scrollController.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final localization = AppLocalizations.of(context)!;
+    final elementsAsync = ref.watch(elementsProvider);
+    final isPersian = Localizations.localeOf(context).languageCode == 'fa';
+    final compact = MediaQuery.sizeOf(context).width < 430;
+
+    return Directionality(
+      textDirection: isPersian ? TextDirection.rtl : TextDirection.ltr,
+      child: Scaffold(
+        appBar: AppBar(
+          titleSpacing: compact ? 8 : 16,
+          title: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              Text(localization.assistantTitle),
+              Text(
+                localization.assistantSubtitle,
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+                style: Theme.of(context).textTheme.labelSmall?.copyWith(
+                      color: Theme.of(context).hintColor,
+                      fontWeight: FontWeight.normal,
+                    ),
+              ),
+            ],
+          ),
+          actions: compact
+              ? [
+                  PopupMenuButton<_AssistantMenuAction>(
+                    tooltip: localization.moreOptions,
+                    onSelected: (action) {
+                      switch (action) {
+                        case _AssistantMenuAction.locale:
+                          widget.onToggleLocale();
+                          break;
+                        case _AssistantMenuAction.theme:
+                          widget.onToggleTheme();
+                          break;
+                        case _AssistantMenuAction.clear:
+                          if (_entries.isNotEmpty) unawaited(_confirmClear());
+                          break;
+                      }
+                    },
+                    itemBuilder: (context) => [
+                      PopupMenuItem(
+                        value: _AssistantMenuAction.locale,
+                        child: Text(isPersian
+                            ? localization.switchToEnglish
