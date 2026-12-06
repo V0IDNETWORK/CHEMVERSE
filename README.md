@@ -134,6 +134,7 @@ docs/                      architecture, provenance and roadmap
 - Project creator: **Iliya Yousfvand**
 - Developer identity: **ilianothing**
 - GitHub: <https://github.com/V0IDNETWORK>
+- chemverse <https://chemverse.novinyare.ir/>
 - Organization / project identity: **V0IDNETWORK**
 
 CHEMVERSE is not affiliated with or certified by IUPAC, NIST, CIAAW, or PubChem. These organizations are credited as scientific data sources only. The project license has not yet been selected; no open-source license is implied by this repository.
